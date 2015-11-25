@@ -1,1 +1,1 @@
---
+* No máximo 3 (três) livros poderão ser emprestados a cada aluno.
